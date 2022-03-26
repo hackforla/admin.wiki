@@ -7,3 +7,6 @@ We use a variety of tools at HackforLa, these tutorials represent answers to com
 
 ## Miro 
 - [Miro limits](miro-limits)
+
+## Zoom 
+- [Zoom](zoom-access-troubleshooting)
