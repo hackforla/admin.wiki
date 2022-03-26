@@ -9,4 +9,4 @@ We use a variety of tools at HackforLa, these tutorials represent answers to com
 - [Miro limits](miro-limits)
 
 ## Zoom 
-- [Zoom: Another Meeting in Progress](zoom:-another-meeting-in-progress)
+- [Zoom: Another Meeting in Progress](zoomanother-meeting-in-progress)
