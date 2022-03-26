@@ -11,6 +11,6 @@ Items listed below were identified during our #adminchannel Slack review and ide
 - when you're leaving the project, here is what we need you to do [Leaving the Project issue](https://github.com/hackforla/design-systems/wiki/Leaving-the-project) - don't do these steps  
 
 - [Tools](tools)
-  - Instructions for [GitHub saved replies](GitHub---Saved-Replies)
-  - what to do when you see this on GitHub ![image (1)](https://user-images.githubusercontent.com/38144130/159130318-b346d3a5-326a-430d-a537-ea0ff62a41ae.png)
+  - Instructions for [GitHub saved replies](GitHub-Saved-Replies)
+  - what to do when you see [Error](GitHub-Comment-Error)
   - [Miro](miro)
