@@ -9,9 +9,8 @@ Items listed below were identified during our #adminchannel Slack review and ide
 - [ ] help, my zoom is telling me another meeting is in progress 
 - [ ] see tutorial for how to solve zoom access problem 
 - when you're leaving the project, here is what we need you to do [Leaving the Project issue](https://github.com/hackforla/design-systems/wiki/Leaving-the-project) - don't do these steps  
-- [ ] what to do when you see this 
-![image (1)](https://user-images.githubusercontent.com/38144130/159130318-b346d3a5-326a-430d-a537-ea0ff62a41ae.png)
+
 - [Tools](tools)
   - Instructions for [GitHub saved replies](GitHub---Saved-Replies)
-  - [Miro](miro) has a limit of 32 team members on their free trial 
-![Capture](https://user-images.githubusercontent.com/38144130/159130386-faa279da-8308-4ed4-805e-5b5428fb9c91.PNG)
+  - what to do when you see this on GitHub 
+  - [Miro](miro)
