@@ -4,3 +4,6 @@ We use a variety of tools at HackforLa, these tutorials represent answers to com
 ## GitHub
 - [Saved replies](GitHub---Saved-Replies)
 - [Error](GitHub-Comment-Error) when trying to edit a comment
+
+## Miro 
+- [Miro limits](miro-limits)
