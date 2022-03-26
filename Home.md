@@ -13,3 +13,4 @@ Items listed below were identified during our #adminchannel Slack review and ide
 - [Tools](tools)
   - [GitHub](tools#github)
   - [Miro](tools#miro)
+  - Zoom
