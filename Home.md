@@ -1,7 +1,7 @@
-Knowledge base
+Knowledge Base
 
-Items listed below were identified during our #adminchannel Slack review and identified as good items to list in the Getting Started repo as FAQ's, which can be listed in individual project wikis 
-(here's stuff that applies to every team all people) 
+Hi! The admin team at HackforLA has identified the following as frequently asked questions within the organization. Please help us add to this document, by [list steps here for how folks can add to this wiki]. 
+
 - [ ] how to assign yourself to first issue 
 - [Guides project board](https://github.com/orgs/hackforla/projects/3)
 - [ ] adding folks to existing calendar invite
