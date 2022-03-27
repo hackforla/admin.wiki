@@ -13,4 +13,4 @@ Hi! The admin team at HackforLA has identified the following as frequently asked
 - [Tools](tools)
   - [GitHub](tools#github)
   - [Miro](tools#miro)
-  - Zoom
+  - [Zoom](tools#zoom)
