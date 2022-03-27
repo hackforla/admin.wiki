@@ -10,3 +10,5 @@ We use a variety of tools at HackforLa, these tutorials represent answers to com
 
 ## Zoom 
 - [Zoom: Another Meeting in Progress](https://github.com/hackforla/admin/wiki/Zoom:-another-meeting-in-progress)
+- [Zoom: Why you can't be a second host on zoom with yourname@gmail.com](Zoom:second-host) 
+- [Zoom: Instructions for common access problems](Zoom:instructions-common-access-problems)
