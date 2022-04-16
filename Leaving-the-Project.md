@@ -11,6 +11,8 @@
 * We would love to give you a send-off, which usually involves all the team members mentioning what they most liked about working with you.
 
 * The team may need to fill your role, please write the copy and provide it to your PM. Examples for role can be found here
-* Visit the team rosterand change your role to 'Inactive'
-* Add your Linkedin to the Design Systems channel so we can keep in touch.
+
+### Roster
+* Please change your role to 'Inactive' (please don't delete your info from the roster, we may need to get in touch later, (e.g., to let you know your project is launching, Adding your info to a Former Team Members who made this project possible page, still can't get access to a file you created, etc.)
+* Make sure your linkedIn is on the roster so we can connect with you
 * Don't forget to add what you accomplished to our success stories page.
