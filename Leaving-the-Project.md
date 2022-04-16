@@ -1,6 +1,7 @@
 * Please don't ghost us, let the PM know (they won't bite).
-* Provide a list of the Issues and status of the Issue you are working on to the PM.
-* Do you have any Google documents that you created and have not placed them in the Google shared workplace please migrate them
+* The PM will look at any issues you are assigned to and talk to you about those issues
+* By now any google documents that you have created should be in the shared drive.  In order to confirm that, the PM will need to search their google drive using the search "owner:[replace these brackets with your email].  If they find any files that you have shared personally, they will migrate them.  
+  * Do you have any Google documents that you created and have not placed them in the Google shared workplace please migrate them
 * Make sure you have sent the PM a description of the work you have completed and the rationale behind it. This will need to be included in the project history section.
 * Let the PM know how you would like tell the team (slack, weekly meeting...)
 * The team may need to fill your role, please write the copy and provide it to your PM. Examples for role can be found here
