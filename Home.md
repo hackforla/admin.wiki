@@ -12,7 +12,7 @@ Hi! The admin team at HackforLA has identified the following as frequently asked
 - [adding folks to existing calendar invite](https://github.com/hackforla/product-management/wiki/Team-Calendaring#how-to-set-up-google-calendar-invites-for-your-team)
 
 ### Expected Team Behavior
-- when you're leaving the project, here is what we need you to do [Leaving the Project issue](https://github.com/hackforla/design-systems/wiki/Leaving-the-project) - don't do these steps  
+- when you're leaving the project, here is what we need you to do [Leaving the Project](Leaving-the-Project)
 
 - [Tools](tools)
   - [GitHub](tools#github)
