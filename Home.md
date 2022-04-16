@@ -1,6 +1,6 @@
 Knowledge Base
 
-Hi! The admin team at HackforLA has identified the following as frequently asked questions within the organization. Please help us add to this document, by [list steps here for how folks can add to this wiki]. 
+Hi! The admin team at HackforLA has identified the following as frequently asked questions within the organization. Please help us add to this document, by leaving a comment on this [issue](https://github.com/hackforla/admin/issues/46).  
 
 - [ ] how to assign yourself to first issue 
 - [Guides project board](https://github.com/orgs/hackforla/projects/3)
