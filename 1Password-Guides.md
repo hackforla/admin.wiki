@@ -1,6 +1,8 @@
 # 1Password Guides
 
 ## Guides that PMs frequently need
+- Where can I find my secret key?
+  - When you signed up to 1Password, it automatically downloaded a file it named emergency kit.  Search for the words "Emergency kit" on your hard drive, and you will probably find it.
 - How to do an account recovery
 - How to get one of your team members added to your team's 1Password vault
 
