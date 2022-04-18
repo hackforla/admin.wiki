@@ -1,10 +1,13 @@
 Knowledge Base
 
-Hi! The admin team at HackforLA has identified the following as frequently asked questions within the organization. Please help us add to this document, by leaving a comment on this [issue](https://github.com/hackforla/admin/issues/46).  
+Hi! The admin team at Hack for LA has identified the following as frequently asked questions within the organization. Please help us add to this document, by leaving a comment on this [issue](https://github.com/hackforla/admin/issues/46).  
 
 ### Keeping your project team info up to date
 - Updating the Hack for LA website
 - [Updating project meeting times on VRMS](https://github.com/hackforla/VRMS/issues/new?assignees=&labels=1+week+change+request&template=add-edit-team-meeting-time.md&title=Meeting+time+change+request+for+%5BProject+Name%5D) (they show up on the website, but come from VRMS)
+
+### Expected Team Behavior
+- when you're leaving the project, here is what we need you to do [Leaving the Project](Leaving-the-Project)
 
 ### Where to find instructions
 #### Guides
@@ -18,7 +21,3 @@ Not guides, but at least a checklist or links to what you need.  Some of these w
   - [Miro](tools#miro)
   - [Zoom](tools#zoom)
   - [Google Workspace](tools#google) - Calendar, Email, Docs, Sheets, Tables
-
-### Expected Team Behavior
-- when you're leaving the project, here is what we need you to do [Leaving the Project](Leaving-the-Project)
-
