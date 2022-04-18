@@ -8,6 +8,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  Here
 - Admin or Write [GitHub: Access to a Project repository](GitHub-Teams)
 - [GitHub: Saved replies](GitHub---Saved-Replies)
 - [GitHub: Error](GitHub-Comment-Error) when trying to edit a comment
+- how to assign yourself to first issue
 
 ## Miro 
 - [Miro limits](miro-limits)
