@@ -10,6 +10,14 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  Here
 - [GitHub: Error](GitHub-Comment-Error) when trying to edit a comment
 - how to assign yourself to first issue
 
+### Google Workspace
+- Calendar
+  - [adding folks to existing calendar invite](https://github.com/hackforla/product-management/wiki/Team-Calendaring#how-to-set-up-google-calendar-invites-for-your-team)
+- Email
+- Docs
+- Sheets
+- Tables
+
 ## Miro 
 - [Miro limits](miro-limits)
 
