@@ -5,9 +5,9 @@ We use a variety of tools at HackforLa, these tutorials represent answers to com
 We are in the process of writing [guides for 1Password](1Password-Guides).  Here are some that are finished.  They mostly require you to have 1Password admin access.  Please feel free to post in the #Admin slack channel if you need a member of your team added your team's 1Password vault.
 
 ## GitHub
-- Admin or Write [Access to a Project repository](GitHub-Teams)
-- [Saved replies](GitHub---Saved-Replies)
-- [Error](GitHub-Comment-Error) when trying to edit a comment
+- Admin or Write [GitHub: Access to a Project repository](GitHub-Teams)
+- [GitHub: Saved replies](GitHub---Saved-Replies)
+- [GitHub: Error](GitHub-Comment-Error) when trying to edit a comment
 
 ## Miro 
 - [Miro limits](miro-limits)
@@ -16,3 +16,4 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  Here
 - [Zoom: Another Meeting in Progress](https://github.com/hackforla/admin/wiki/Zoom:-another-meeting-in-progress)
 - [Zoom: Why you can't be a second host on zoom with yourname@gmail.com](Zoom:-second-host) 
 - [Zoom: Instructions for common access problems](Zoom:-instructions-common-access-problems)
+- [Zoom: Get a Zoom link for your team meeting](Zoom:-get-zoom-link)
