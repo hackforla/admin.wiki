@@ -21,7 +21,7 @@
   * [Revenue](https://github.com/hackforla/revenue/projects/2)
 
 ### Roster
-* Change your role to 'Inactive' (please don't delete your info from the roster, we may need to get in touch later, (e.g., to let you know your project is launching, Adding your info to a Former Team Members who made this project possible page, still can't get access to a file you created, etc.)
+* Change your role to 'Inactive' (please don't delete your info from the roster, we may need to get in touch later; e.g., to let you know your project is launching, Adding your info to a Former Team Members who made this project possible page, still can't get access to a file you created, etc.)
 * Make sure your linkedIn is on the roster so we can connect with you
 
 ### Wins
