@@ -8,8 +8,7 @@
 ### Let the team know you are leaving
 * Please don't ghost us, let the PM know (they won't bite).
 * We would love to give you a send-off, which usually involves all the team members mentioning what they most liked about working with you.  Please let your team lead know if you don't want this.
-
-* The team may need to fill your role, please write the copy and provide it to your PM. Examples for role posting can be found on the role posting boards: 
+* The team may need to fill your role.  If you are able to write the copy and provide it to your PM, its always appreciated. Examples for role posting can be found on the role posting boards: 
   * [UI/UX - Design](https://github.com/hackforla/UI-UX/projects/3)
   * [UI/UX - Research](https://github.com/hackforla/UI-UX/projects/2)
   * [UI/UX - Writing](https://github.com/hackforla/UI-UX/projects/7)
