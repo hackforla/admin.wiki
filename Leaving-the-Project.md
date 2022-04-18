@@ -11,12 +11,12 @@
 * We would love to give you a send-off, which usually involves all the team members mentioning what they most liked about working with you.  Please let your team lead know if you don't want this.
 
 * The team may need to fill your role, please write the copy and provide it to your PM. Examples for role can be found here: 
-[UI/UX - Design](https://github.com/hackforla/UI-UX/projects/3)
-[UI/UX - Research](https://github.com/hackforla/UI-UX/projects/2)
-[Data Science](https://github.com/hackforla/data-science/projects/2)
-[Engineering](https://github.com/hackforla/development/projects/2)
-[DevOps](https://github.com/hackforla/ops/projects/1)
-[Product Management](https://github.com/hackforla/product-management/projects/8)
+* [UI/UX - Design](https://github.com/hackforla/UI-UX/projects/3)
+* [UI/UX - Research](https://github.com/hackforla/UI-UX/projects/2)
+* [Data Science](https://github.com/hackforla/data-science/projects/2)
+* [Engineering](https://github.com/hackforla/development/projects/2)
+* [DevOps](https://github.com/hackforla/ops/projects/1)
+* [Product Management](https://github.com/hackforla/product-management/projects/8)
 
 ### Roster
 * Please change your role to 'Inactive' (please don't delete your info from the roster, we may need to get in touch later, (e.g., to let you know your project is launching, Adding your info to a Former Team Members who made this project possible page, still can't get access to a file you created, etc.)
