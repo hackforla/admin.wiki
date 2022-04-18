@@ -1,5 +1,3 @@
-* Please don't ghost us, let the PM know (they won't bite).
-
 ### Issues
 * The PM will look at any issues you are assigned to and talk to you about any questions they have on those issues.  If you need to communicate where you left off, what still needs to be done, or any other information that would make it possible for someone else to work on the issue, please put it in a comment on the issue.  Ideally, when your PM or lead looks at the issue, they should have no questions, because you have already done the Knowledge Transfer.
 
@@ -8,6 +6,7 @@
   * The above is useful, but it does not take care of any documents that you changed the permissions on to anyone can edit, and that are still located in your personal drive.  Because those won't show up when the PM does the search.  So you have to search your drive for all the key words that might be in files that you personally own.  While using the owned by me search in google.
 
 ### Let the team know you are leaving
+* Please don't ghost us, let the PM know (they won't bite).
 * We would love to give you a send-off, which usually involves all the team members mentioning what they most liked about working with you.  Please let your team lead know if you don't want this.
 
 * The team may need to fill your role, please write the copy and provide it to your PM. Examples for role posting can be found on the role posting boards: 
