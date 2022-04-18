@@ -2,7 +2,7 @@
 We use a variety of tools at HackforLa, these tutorials represent answers to common questions we've received at HackforLA. 
 
 ## 1Password
-We are in the process of writing guides for 1Password.  Here are some that are finished.  They mostly require you to have 1Password admin access.  Please feel free to post in the #Admin slack channel if you need a member of your team added your team's 1Password vault.
+We are in the process of writing [guides for 1Password](1Password-Guides).  Here are some that are finished.  They mostly require you to have 1Password admin access.  Please feel free to post in the #Admin slack channel if you need a member of your team added your team's 1Password vault.
 
 ## GitHub
 - [Saved replies](GitHub---Saved-Replies)
