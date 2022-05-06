@@ -34,8 +34,8 @@ FYI: When you put things in the review column, please be as specific as possible
 
 
 ### GitHub's help files for saved replies
-[About Saved Replies](https://docs.github.com/en/enterprise-cloud@latest/get-started/writing-on-github/working-with-saved-replies/about-saved-replies)
-[Creating a saved reply](https://docs.github.com/en/enterprise-cloud@latest/articles/creating-a-saved-reply)
-[Using saved replies](https://docs.github.com/en/enterprise-cloud@latest/articles/using-saved-replies)
-[Editing a saved reply](https://docs.github.com/en/enterprise-cloud@latest/articles/editing-a-saved-reply)
-[Deleting a saved reply](https://docs.github.com/en/enterprise-cloud@latest/articles/deleting-a-saved-reply)
+* [About Saved Replies](https://docs.github.com/en/enterprise-cloud@latest/get-started/writing-on-github/working-with-saved-replies/about-saved-replies)
+* [Creating a saved reply](https://docs.github.com/en/enterprise-cloud@latest/articles/creating-a-saved-reply)
+* [Using saved replies](https://docs.github.com/en/enterprise-cloud@latest/articles/using-saved-replies)
+* [Editing a saved reply](https://docs.github.com/en/enterprise-cloud@latest/articles/editing-a-saved-reply)
+* [Deleting a saved reply](https://docs.github.com/en/enterprise-cloud@latest/articles/deleting-a-saved-reply)
