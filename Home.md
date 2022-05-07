@@ -3,7 +3,7 @@ Knowledge Base
 Hi! The admin team at Hack for LA has identified the following as frequently asked questions within the organization. Please help us add to this document, by leaving a comment on this [issue](https://github.com/hackforla/admin/issues/46).  
 
 ### Keeping your project team info up to date
-- Updating the Hack for LA website
+- [Updating the Hack for LA website](https://github.com/hackforla/website/issues/new?assignees=&labels=P-Feature%3A+Project+Info+and+Page%2C+role%3A+back+end%2FdevOps%2C+role%3A+front+end%2C+Size%3A+Small%2C+size%3A+0.5pt&template=project-profile-card-review-and-update.md&title=Update+Project+Profile%3A+%5BProject+Name%5D) - review and ask for updates
 - [Updating project meeting times on VRMS](https://github.com/hackforla/VRMS/issues/new?assignees=&labels=1+week+change+request&template=add-edit-team-meeting-time.md&title=Meeting+time+change+request+for+%5BProject+Name%5D) (they show up on the website, but come from VRMS)
 
 ### Expected Team Behavior
