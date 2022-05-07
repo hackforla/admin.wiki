@@ -18,6 +18,7 @@ Hack for La makes their own guides.
 ### Guidance 
 Not guides, but at least a checklist or links to what you need.  Some of these wiki pages will become guides in the future.  But in the meantime please use the instruction and let us know how it can be improved.
 - [Tools](tools)
+  - [1Password](tools#1password)
   - [GitHub](tools#github)
   - [Miro](tools#miro)
   - [Zoom](tools#zoom)
