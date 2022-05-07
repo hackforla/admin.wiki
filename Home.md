@@ -13,6 +13,7 @@ Hi! The admin team at Hack for LA has identified the following as frequently ask
 #### Guides
 Hack for La makes their own guides.  
 - [How to find a Guide you are looking for](https://github.com/orgs/hackforla/projects/3) - Guides Tacker: This is a project board with all the guides on it.  You can use the filter to search for the guide you are looking for.  Many of the guides are in progress, please adopt one, or help the person who is working on it.
+- [Instructions for how to work with Guides](https://github.com/hackforla/guides/wiki/Guide-Resources#instructions-for-how-to-work-with-guides)
 
 ### Guidance 
 Not guides, but at least a checklist or links to what you need.  Some of these wiki pages will become guides in the future.  But in the meantime please use the instruction and let us know how it can be improved.
