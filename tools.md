@@ -9,7 +9,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 - [GitHub: Saved replies](GitHub---Saved-Replies)
 - [GitHub: Error](GitHub-Comment-Error) when trying to edit a comment
 - how to assign yourself to first issue
-- How to use the [Beta Project Boards](https://github.com/hackforla/admin/wiki/How-to-Use-Beta-GitHub-Project-Boards)
+- How to use the [Beta Project Boards](https://github.com/hackforla/admin/wiki/GitHub:-Project-Boards)
 
 ### Google Workspace
 - Calendar
