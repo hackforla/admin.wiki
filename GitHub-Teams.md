@@ -4,8 +4,8 @@ Every project at Hack for LA should have a Product Manager that has been given M
 
 Maintainer access allows the user to add other people to the team, as long as they are already in GitHub (which only happens during onboarding).
 
-[insert screenshot of maintainer access]
 
+[insert screenshot]
 
 Onboarding steps: https://www.hackforla.org/getting-started
 Find next onboarding date: https://www.meetup.com/hackforla/events
