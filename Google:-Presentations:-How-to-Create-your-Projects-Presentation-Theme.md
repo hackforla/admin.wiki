@@ -11,7 +11,7 @@ It's important that your project have a slide template and theme for your presen
 <img src="https://user-images.githubusercontent.com/37763229/187941027-19f14e3e-eb6d-4879-8073-a276bb461521.png" width=400px>
 
 ### bext
-![image](https://user-images.githubusercontent.com/37763229/187941875-d0d7855b-9bd8-4b5f-91bf-436290ecb084.png)
+<img src="https://user-images.githubusercontent.com/37763229/187941875-d0d7855b-9bd8-4b5f-91bf-436290ecb084.png" width=500px>
 
 
 ### Related to 
