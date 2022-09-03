@@ -23,3 +23,4 @@ Not guides, but at least a checklist or links to what you need.  Some of these w
   - [Miro](tools#miro)
   - [Zoom](tools#zoom)
   - [Google Workspace](tools#google) - Calendar, Email, Docs, Sheets, Tables
+  - [Slack](tools#slack)
