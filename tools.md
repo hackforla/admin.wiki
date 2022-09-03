@@ -29,3 +29,6 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 - [Zoom: Why you can't be a second host on zoom with yourname@gmail.com](Zoom:-second-host) 
 - [Zoom: Instructions for common access problems](Zoom:-instructions-common-access-problems)
 - [Zoom: Get a Zoom link for your team meeting](Zoom:-get-zoom-link)
+
+# Slack
+- [Slack: Private Channels](Slack)
