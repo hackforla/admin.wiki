@@ -8,9 +8,10 @@ How to Use Beta GitHub Project Boards
 1. Many projects have links in their wiki to the current boards.  Each project will need to write up a migration plan for what links will need to be changed to make sure there are not out of date links on their project
 1. Many projects have cards on their project board.  These will be automatically converted to draft issues and they don't work the same way as cards, so that information will need to be part of the projects migration plan.  Probably these links will need to be moved to the wiki.
 
-Notes on how to create the project at the org level, associate the project to the repo and then access the project at the repo level
+
 
 ### How to use them (when we do the migration)
+Notes on how to create the project at the org level, associate the project to the repo and then access the project at the repo level
 #### How to create the project at the org level?
 - Go to https://github.com/hackforla
 - Click on "Projects" tab
