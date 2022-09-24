@@ -1,5 +1,14 @@
 How to Use Beta GitHub Project Boards
 
+Message from Bonnie on Slack
+2022-09-24 Hi PMs  -- You may have noticed that GitHub has launched a new type of project board.  Please hold off on using them for now.  
+The website team had a 2-hour meeting with GitHub and here is why we want everyone to hold off
+1. When you make the board it will have to have your project name, unlike the current boards, because they will all be in one place, so having multiple project boards be called "project board" or project management" will make it impossible to know which one is yours.
+   1. Please add your project initials to your project board now.  (e.g., [Food oasis project board](https://github.com/hackforla/food-oasis/projects/8) would be called FOLA: Project Management)
+1. Currently, they will be changing this hopefully soon, when you go to one of the new boards, you leave the menu for your project repo.  So moving from board to issues to wiki tabs is impossible. You have to navigate back to your repo and the menu of how to do that has changed to a new placement that is not intuitive.
+1. Many projects have links in their wiki to the current boards.  Each project will need to write up a migration plan for what links will need to be changed to make sure there are not out of date links on their project
+1. Many projects have cards on their project board.  These will be automatically converted to draft issues and they don't work the same way as cards, so that information will need to be part of the projects migration plan.  Probably these links will need to be moved to the wiki.
+
 Notes on how to create the project at the org level, associate the project to the repo and then access the project at the repo level
 
 ### Action Items
@@ -9,6 +18,7 @@ Figure out the answers to these questions
     - Go to https://github.com/hackforla
     - Click on "Projects" tab
     - Click on green "Create project" button on the right of your screen
+    - Make sure to name it [project initials]: Project Management (e.g., FOLA: Project Management, YJN: Project Management, etc.)
 - [x] How to get a project at the org level associated with a repo, such as the Website repo?
   - Ans:
     - After creating a new beta project board, go to the repo (such as the Website repo) you want the board associated with
