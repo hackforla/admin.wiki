@@ -1,6 +1,6 @@
 How to Use Beta GitHub Project Boards
 
-Message from Bonnie on Slack
+### Message from Bonnie on Slack
 2022-09-24 Hi PMs  -- You may have noticed that GitHub has launched a new type of project board.  Please hold off on using them for now.  The website team had a 2-hour meeting with GitHub and here are some of our notes 
 1. When you make the board it will have to have your project name, unlike the current boards, because they will all be in one place, so having multiple project boards be called "project board" or project management" will make it impossible to know which one is yours.
    1. Please add your project initials to your project board now.  (e.g., [Food oasis project board](https://github.com/hackforla/food-oasis/projects/8) would be called FOLA: Project Management)
