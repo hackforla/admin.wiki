@@ -12,6 +12,11 @@ How to Use Beta GitHub Project Boards
 
 ### How to use them (when we do the migration)
 Notes on how to create the project at the org level, associate the project to the repo and then access the project at the repo level
+#### If you already have a project board, you can migrate
+- GitHub has made a migration tool
+- Make sure you have renamed your board before you use it
+- Make sure you have moved any info on cards into your wiki before you use it
+
 #### How to create the project at the org level?
 - Go to https://github.com/hackforla
 - Click on "Projects" tab
