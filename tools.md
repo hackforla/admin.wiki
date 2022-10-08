@@ -11,7 +11,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 - how to assign yourself to first issue
 - How to use the [Beta Project Boards](https://github.com/hackforla/admin/wiki/GitHub:-Project-Boards)
 
-### Google Workspace
+## Google Workspace
 - Calendar
   - [Adding folks to existing calendar invite](https://github.com/hackforla/product-management/wiki/Team-Calendaring#how-to-set-up-google-calendar-invites-for-your-team)
   - Creating a new team calendar invite
