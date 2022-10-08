@@ -23,7 +23,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 - [Presentations]()
 
 ## Miro 
-- [Miro limits](Miro:-Limits)
+- [Miro limits] (Miro:-Limits)
 
 ## Zoom 
 - [Zoom: Another Meeting in Progress](https://github.com/hackforla/admin/wiki/Zoom:-another-meeting-in-progress)
