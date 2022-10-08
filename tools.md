@@ -14,7 +14,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 ### Google Workspace
 - Calendar
   - [Adding folks to existing calendar invite](https://github.com/hackforla/product-management/wiki/Team-Calendaring#how-to-set-up-google-calendar-invites-for-your-team)
-  - [Creating a new team calendar invite]
+  - Creating a new team calendar invite
   - [Offboarding member from invites](https://github.com/hackforla/communities-of-practice/wiki/Offboarding-member-from-invites)
 - Email
 - Docs
