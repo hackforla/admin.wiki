@@ -12,3 +12,5 @@
 - Find the credentials for the email (i.e. Zoom1@hackforla.org), which are stored in the same 1password vault as the zoom login credentials
 - Login to the email address (i.e. Zoom1@hackforla.org), copy verification code sent from Zoom and input it where being asked 
 
+![](https://user-images.githubusercontent.com/38144130/194724191-ab084f9e-8231-4f8e-b41a-bc6db530671d.png)
+
