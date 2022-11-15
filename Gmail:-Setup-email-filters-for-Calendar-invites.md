@@ -10,8 +10,7 @@ We need to create a filter that archives meeting cancelation email notifications
 #### Set up the Gmail account with the structure you need 
 - [ ] Open the Gmail account to create filter(s) in
 - [ ] Create the labels you need (see resources for list)
-- [ ] Go to the Setting>Filters and Blocked Addresses in your Gmail account by copying[this link](https://mail.google.com/mail/u/0/?tab=rm&ogbl#settings/filters)
-into your browser (if this takes you to another email address, use the instructions to get to `Filters and Blocked Addresses` through the settings tab of the email you want to use)
+- [ ] Go to the Setting>Filters and Blocked Addresses in your Gmail account by copying[this link](https://mail.google.com/mail/u/0/?tab=rm&ogbl#settings/filters) into your browser (if this takes you to another email address, use the instructions to get to `Filters and Blocked Addresses` through the settings tab of the email you want to use)
 
 #### Create your filter(s)
 - [ ] Click on 'Create a new filter'
