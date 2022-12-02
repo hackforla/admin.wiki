@@ -34,3 +34,4 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 
 ## Slack
 - [Slack: Private Channels](https://github.com/hackforla/admin/wiki/Slack:-Private-Channels)
+- [Slack: Find a slack handle]
