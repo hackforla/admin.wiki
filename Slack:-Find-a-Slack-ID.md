@@ -2,7 +2,7 @@
 1. Go to the [HfLA slack](https://hackforla.slack.com/) on your computer and click on your profile picture.
 ![image](https://user-images.githubusercontent.com/37763229/205334547-fd1ca7e7-f518-4b9d-a5f2-5bca7b7653bb.png)
 
-### Find someone else's slack handle
+### Find someone else's Slack handle
 - Method 1: find their profile from a message in a Slack channel
 Find a message from that person, and 
 -  Method 2: Use the search at the top of the Slack to search their name
