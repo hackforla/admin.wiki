@@ -24,6 +24,7 @@ Not guides, but at least a checklist or links to what you need.  Some of these w
   - [Zoom](tools#zoom)
   - [Google Workspace](tools#google) - Calendar, Email, Docs, Sheets, Tables
   - [Slack](tools#slack)
+  - [Adobe](tools#adobe)
 
 ### Reaching the Admin Team
 - Is it an administrative or partnership issue? Please use the [#admin](https://hackforla.slack.com/archives/C01Q24YF56J)
