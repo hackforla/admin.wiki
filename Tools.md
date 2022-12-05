@@ -38,4 +38,4 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 - [Slack: Find a slack ID](https://github.com/hackforla/admin/wiki/Slack:-Find-a-Slack-ID)
 
 ### Adobe
-- [Adobe: Bookmark a page]
+- [Adobe: Bookmark a page](https://github.com/hackforla/admin/wiki/Adobe:-Bookmark-a-PDF-page)
