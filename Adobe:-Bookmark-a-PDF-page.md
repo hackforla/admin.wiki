@@ -4,4 +4,4 @@ To target an HTML link to a specific page in a PDF file, add #page=[page number]
 
 For example, this HTML tag opens page 4 of a PDF file named myfile.pdf:
 
-<A HREF="http://www.example.com/myfile.pdf#page=4">
+`<A HREF="http://www.example.com/myfile.pdf#page=4">`
