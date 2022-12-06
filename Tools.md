@@ -40,3 +40,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 
 ### Adobe
 - [Adobe: Bookmark a page](https://github.com/hackforla/admin/wiki/Adobe:-Bookmark-a-PDF-page)
+
+### Text Tools
+- [Compare two text blocks to find difference](https://www.diffchecker.com/diff/)
+- [VS Code](https://code.visualstudio.com/) - usually used by developers.  Can be used as a text editor, markdown file creator, etc.
