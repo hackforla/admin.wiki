@@ -7,7 +7,7 @@ The default setting of every spreadsheet is more columns and rows than you will 
 
 #### How to delete the extra columns
 - Place cursor on the column where you want to start deleting downward
-- (Windows: Shift + Ctrl + ↓) 
+- Windows: Shift + Ctrl + ↓
 - Right click on numbered area on left
 - Select Delete Rows
 
