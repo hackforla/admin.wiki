@@ -21,6 +21,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
   -[Setup email filters for Calendar invites](https://github.com/hackforla/admin/wiki/Gmail:-Setup-email-filters-for-Calendar-invites)
 - Docs
 - Sheets
+  - [Formatting](https://github.com/hackforla/admin/wiki/Sheets:-How-to-format-a-spreadsheet-professionally)
 - Tables
 - [Presentations]
 
