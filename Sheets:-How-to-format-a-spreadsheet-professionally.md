@@ -34,7 +34,7 @@ When you freeze the top rows and optionally left columns, you make the spreadshe
 Using Filters will help you sort the data
 
 #### How to create a filter for the whole sheet
-- Select the entire sheet (Windows: Ctrl + A  |  Mac: Command + A)
+- Select the entire sheet (Windows: Ctrl + A  |  Mac: ⌘ + A)
 - Select Data menu
 - Select Create a filter
 
