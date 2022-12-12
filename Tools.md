@@ -14,7 +14,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 
 ## Google Workspace
 - Drive
-  - Finding a resource in a specific shared drive(find-a-resource-in-a-shared-drive)
+  - [Finding a resource in a specific shared drive](find-a-resource-in-a-shared-drive)
 - Calendar
   - [Adding folks to existing calendar invite](https://github.com/hackforla/product-management/wiki/Team-Calendaring#how-to-set-up-google-calendar-invites-for-your-team)
   - Creating a new team calendar invite
