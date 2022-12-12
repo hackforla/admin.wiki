@@ -13,6 +13,8 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 - How to [convert data to and from markdown tables](https://github.com/hackforla/admin/wiki/Copying-Data-to-and-from-Markdown-to-Sheets)
 
 ## Google Workspace
+- Drive
+  - Finding a resource in a specific shared drive
 - Calendar
   - [Adding folks to existing calendar invite](https://github.com/hackforla/product-management/wiki/Team-Calendaring#how-to-set-up-google-calendar-invites-for-your-team)
   - Creating a new team calendar invite
