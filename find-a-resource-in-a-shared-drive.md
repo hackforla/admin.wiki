@@ -1,5 +1,5 @@
 # Search for a resource in a specific shared drive
-# How to search for a file in a drive
+#### How to search for a file in a drive
 1. Access[drive.google.com/drive/shared-drives](https://drive.google.com/drive/shared-drives)
 1. Open the shared drive
 1. Access on the Search Bar
