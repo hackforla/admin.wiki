@@ -6,7 +6,7 @@
 1. Choose 'Search'
 
 ### Example
-#### Search for the YJN team roster
+#### Search for the Youth Justice Nav team roster
 ![locationYJN](https://user-images.githubusercontent.com/75643389/207159792-5171fe0f-8e79-4f27-a62e-ca0bb89672fe.png)
 
 ![typespreadsheets](https://user-images.githubusercontent.com/75643389/207160010-344a2621-5a2e-48d2-a5d0-b0991ec228e8.png)
