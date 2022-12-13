@@ -12,14 +12,14 @@
 
 ### Example
 #### Search for the Youth Justice Nav team roster
-![locationYJN](https://user-images.githubusercontent.com/75643389/207159792-5171fe0f-8e79-4f27-a62e-ca0bb89672fe.png)
+![location YJN](https://user-images.githubusercontent.com/37763229/207376540-38c52d30-8078-440a-8a2d-604b79634302.png)
 
 ![type spreadsheets](https://user-images.githubusercontent.com/37763229/207376118-c6ced118-6cdc-4bfa-bf65-034b4ea97a3a.png)
 
 ![hassthewordsroster](https://user-images.githubusercontent.com/75643389/207160257-844fd6cd-de95-407b-92af-141678a3fd84.png)
 
 #### Search for Presentations
-![locationYJN](https://user-images.githubusercontent.com/75643389/207159792-5171fe0f-8e79-4f27-a62e-ca0bb89672fe.png)
+![location YJN](https://user-images.githubusercontent.com/37763229/207376540-38c52d30-8078-440a-8a2d-604b79634302.png)
 
 ![type Presentations](https://user-images.githubusercontent.com/37763229/207375736-7c1f9ebf-87e6-49b0-a576-39770c2bedf6.png)
 
