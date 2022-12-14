@@ -9,9 +9,28 @@
 * Delete Start Here column if you team doesn't use it
 * Copy descriptions into cards on your columns
   * Start Here
+  ```
+  Start Here = Includes things like meeting times and zoom links, and anything the team members need to read.
+  ```
   * Ice Box
+  ```
+  Icebox = issues identified that are going to get addressed, but are not being started yet because of dependencies.
+  ```
   * New Issue Review
+  ```
+  All issue that are newly created or coming out of the icebox need to be reviewed by Product to make sure they are complete and prioritized
+  ```
   * Prioritized Backlog
+  ```
+  Prioritized Backlog = features that are ready to work and a priority.  This column should be prioritized by most important first.
+  ```
   * In Progress (actively working)
+  ```
+  In Progress = tasks that are actively being worked on by an individual team member and have been assigned to them in the issue.
+  ```
   * Questions/Review
-  * Done   
+  ```
+  Links/Questions/Review = Issues that you are blocked on because you need an answer from another team member or other type of question/review.
+  ```
+  * Done 
+    - Doesn't need an explanation
