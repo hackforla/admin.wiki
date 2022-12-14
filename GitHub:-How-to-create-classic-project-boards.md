@@ -1,6 +1,6 @@
 ## How to create classic project boards
 
-* go to hamburger menu
+* go to hamburger menu ![image](https://user-images.githubusercontent.com/37763229/207724342-308578d9-a081-43ee-a06b-0f1cba06923f.png)
 * click `...`
 * Choose Copy
 * in the "Owner" drop down, write in your repository hackforla/[Replace YOUR REPO NAME]
