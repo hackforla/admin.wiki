@@ -7,7 +7,12 @@
 * Choose `Copy project`
 * Change [COPY] Template Board to Project Management
 * Delete Start Here column if you team doesn't use it
-* Copy descriptions into cards on your columns
+* Copy column descriptions into cards on your columns by
+  * Copying the content below
+  * Choose the `+` at the top of the column on your new board
+  * Paste in the content
+  * Choose Add
+  * Choose Cancel
 
 ### Start Here
 ```
