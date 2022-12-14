@@ -3,10 +3,10 @@
 * go to hamburger menu
 * click `...`
 * Choose Copy
-* for Owner, write in your repository hackforla/[Replace YOUR REPO NAME]
+* in the "Owner" drop down, write in your repository hackforla/[Replace YOUR REPO NAME]
+* Change `[COPY] Template Board` to `Project Management`
 * Choose `Copy project`
-* Change [COPY] Template Board to Project Management
-* Delete Start Here column if you team doesn't use it
+* Delete Start Here column if your team doesn't use it
 * Copy column descriptions into cards on your columns by
   * Copying the content below
   * Choose the `+` at the top of the column on your new board
