@@ -8,10 +8,11 @@
 * Change [COPY] Template Board to Project Management
 * Delete Start Here column if you team doesn't use it
 * Copy descriptions into cards on your columns
-  * Start Here
-  ```
-  Start Here = Includes things like meeting times and zoom links, and anything the team members need to read.
-  ```
+
+### Start Here
+```
+Start Here = Includes things like meeting times and zoom links, and anything the team members need to read.
+```
   * Ice Box
   ```
   Icebox = issues identified that are going to get addressed, but are not being started yet because of dependencies.
