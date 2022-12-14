@@ -1,7 +1,7 @@
 ## How to create classic project boards
 
 * go to https://github.com/hackforla/.github/projects/2
-* go to hamburger menu ![image](https://user-images.githubusercontent.com/37763229/207724342-308578d9-a081-43ee-a06b-0f1cba06923f.png) (far right on the page)
+* Select the hamburger menu on right side of the page ![image](https://user-images.githubusercontent.com/37763229/207724342-308578d9-a081-43ee-a06b-0f1cba06923f.png) 
 * click `...`
 * Choose Copy
 * in the "Owner" drop down, write in your repository hackforla/[Replace YOUR REPO NAME]
