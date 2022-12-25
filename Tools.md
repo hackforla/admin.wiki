@@ -17,11 +17,12 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 - Drive
   - [Finding a resource in a specific shared drive](https://github.com/hackforla/admin/wiki/Google:-Drive:-find-a-resource-in-a-shared-drive)
 - Calendar
-  - [Adding folks to existing calendar invite](https://github.com/hackforla/product-management/wiki/Team-Calendaring#how-to-set-up-google-calendar-invites-for-your-team)
+  - [Adding folks to existing calendar invite](https://github.com/hackforla/admin/wiki/Gmail:-Setup-email-filters-for-Calendar-invites)
   - Creating a new team calendar invite
   - [Offboarding member from invites](https://github.com/hackforla/communities-of-practice/wiki/Offboarding-member-from-invites)
 - Email
-  -[Setup email filters for Calendar invites](https://github.com/hackforla/admin/wiki/Gmail:-Setup-email-filters-for-Calendar-invites)
+  - [Setup email filters for Calendar invites](https://github.com/hackforla/admin/wiki/Gmail:-Setup-email-filters-for-Calendar-invites)
+  - [Change owner of calendar invite](https://github.com/hackforla/product-management/wiki/Google-Calendar:-Change-owner-of-calendar-invite)
 - Docs
 - Sheets
   - [Formatting](https://github.com/hackforla/admin/wiki/Sheets:-How-to-format-a-spreadsheet-professionally)
