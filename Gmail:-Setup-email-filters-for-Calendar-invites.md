@@ -20,6 +20,7 @@ We need to create a filter that archives meeting cancelation email notifications
 - [ ] Check the 'Apply the label' box 
   - [ ] Choose the appropriate label to automatically sort incoming event response messages
 - [ ] Check the 'Skip the Inbox (Archive it)' box to move response messages out of your inbox. (You can still view them later)
+- [ ] Check 'Also apply filter to X matching conversations.'
 - [ ] Click 'Create filter'
 - [ ] Repeat for each filter needed
 
