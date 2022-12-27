@@ -1,5 +1,4 @@
-## WIKI page text
-
+## Google Drive Request Access
 <img src="https://user-images.githubusercontent.com/37763229/209589386-4e92214f-a565-4eb2-9452-94581ae47057.png" width=300px>
 
 **We do not allow the use of Request Access.**  Every time you click the button, you will be sent a response email that directs you to this page.  We have thousands of files at Hack for LA, and are working hard to make sure that permissions are given to team members during the team onboarding. 
