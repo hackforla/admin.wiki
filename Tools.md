@@ -16,6 +16,7 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 ## Google Workspace
 - Drive
   - [Finding a resource in a specific shared drive](https://github.com/hackforla/admin/wiki/Google:-Drive:-find-a-resource-in-a-shared-drive)
+  - [Request Access to a Specific File or Drive](https://github.com/hackforla/admin/wiki/Google-Drive:-Request-Access)
 - Calendar
   - [Adding folks to existing calendar invite](https://github.com/hackforla/admin/wiki/Gmail:-Setup-email-filters-for-Calendar-invites)
   - Creating a new team calendar invite
