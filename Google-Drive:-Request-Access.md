@@ -7,7 +7,7 @@
 
 After you attend a Hack for LA onboarding, you should have access to the community of practice drive(s) you selected during the onboarding process.
 
-After Hack for LA onboarding, you can join a project that has an open role by contacting the project lead listed in the role details via the project's Slack channel.  Joining a project will get you access to its project files.
+After Hack for LA onboarding, you can join a project that has an open role by contacting the project lead listed in the role details via the project's Slack channel.  Joining a project will get you access to its project Drive and files.
 
 ### Getting Access to Project's Drive and files
 1. Do you have access to your project's drive?  If not, send a Slack message to your PM.  Getting access to the project drive is a normal part of project onboarding.
