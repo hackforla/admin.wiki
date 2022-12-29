@@ -1,4 +1,4 @@
-## By Date
+## Admin Announcements by Date
 ### 2022-12-29
 📣 We have set up a new  2FA verification system for our Gmail accounts, so Bonnie's or anyone else's number is no longer required to receive access. 
 
