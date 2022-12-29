@@ -4,7 +4,7 @@ Hi! The admin team at Hack for LA has identified the following as frequently ask
 
 ### Org Level Admin Announcements
 - [by date](https://github.com/hackforla/admin/wiki/admin-announcements-by-date)
-- [by tool(https://github.com/hackforla/admin/wiki/admin-announcements-by-tool)
+- [by tool](https://github.com/hackforla/admin/wiki/admin-announcements-by-tool)
 
 ### Keeping your project team info up to date
 - [Updating the Hack for LA website](https://github.com/hackforla/website/issues/new?assignees=&labels=P-Feature%3A+Project+Info+and+Page%2C+role%3A+back+end%2FdevOps%2C+role%3A+front+end%2C+Size%3A+Small%2C+size%3A+0.5pt&template=project-profile-card-review-and-update.md&title=Update+Project+Profile%3A+%5BProject+Name%5D) - review and ask for updates
