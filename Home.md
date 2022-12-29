@@ -2,7 +2,7 @@ Knowledge Base
 
 Hi! The admin team at Hack for LA has identified the following as frequently asked questions within the organization. Please help us add to this document, by leaving a comment on this [issue](https://github.com/hackforla/admin/issues/46). 
 
-### Admin Announcements
+### [Admin Announcements](https://github.com/hackforla/admin/wiki/admin-announcements)
 Items that effect all members (org wide)
 - [by Date](https://github.com/hackforla/admin/wiki/admin-announcements-by-date)
 - [by Tool](https://github.com/hackforla/admin/wiki/admin-announcements-by-tool)
