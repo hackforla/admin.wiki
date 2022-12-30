@@ -22,3 +22,15 @@ Hack for LA Onboarding Events
 ### What does the onboarding entail
 - The event is split up into two parts, the first being a webinar.  The webinar service is provided by Code for America.
 
+### How to start the onboarding
+- log into 1Password
+- Go to the HfLA Onboarding - admin vault
+- Log into the Gmail account into a separate profile
+- Log into the Zoom from the Gmail
+
+### How to join as a panelist
+All the panelists from 2022 have been invited to be panelists for 2023
+- Go to your email and search for `Panelist for Hack for LA Onboarding`
+- Make sure you are opening the email with the links for the event for the current day
+
+
