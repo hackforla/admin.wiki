@@ -45,3 +45,9 @@ All the panelists from 2022 have been invited to be panelists for 2023
 
 *Items that you need to be permissioned on directly<br>
 **We don't make these public outside the onboarding
+
+### Setup before the webinar
+- Message in the #new-joiner-orientation
+```
+@channel join us tonight for new new volunteer onboarding [Replace with ZOOM LINK] - starts in 10 min.
+```
