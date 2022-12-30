@@ -41,6 +41,7 @@ All the panelists from 2022 have been invited to be panelists for 2023
   - new volunteer form - usa**
   - new volunteer form - outside usa**
 - figjam**
+- slack link - has to be regenerated every 30 days and comes from inside the slack application
 
 *Items that you need to be permissioned on directly<br>
 **We don't make these public outside the onboarding
