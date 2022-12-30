@@ -7,7 +7,14 @@ Hack for LA Onboarding Events
 - If you want to help with onboarding, reach out in the #admin Slack channel
 - Several people at hack for LA run the onboarding and help new members through the process
   - There is a calendar invite for the panelists
-    - webinar link for hosts
+    - webinar link for panelist
+    - webinar link for attendee registration
+    - onboarding deck
+    - link to self-help deck
+    - second meeting invite
+    - volunteers table
+    - open roles links
+    - hfla GitHub people link for checking to see if people are members and public
 
 ### How often is it held
 - The onboarding event is held approximately every two weeks
