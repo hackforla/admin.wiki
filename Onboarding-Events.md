@@ -34,5 +34,6 @@ All the panelists from 2022 have been invited to be panelists for 2023
 ### Documents and links used during the onboarding
 - [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/)
 - [GitHub people tab](https://github.com/orgs/hackforla/people)
+- [Volunteer Database](https://tables.area120.google.com/u/0/workspace/bHKoRlcCZyubeRsnie2OgH/table/a8Fi8xyvbbq0gWnJv5p_tB)*
 
-
+*Items that you need to be permissioned on directly
