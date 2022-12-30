@@ -7,7 +7,6 @@ Hack for LA Onboarding Events
 - If you want to help with onboarding, reach out in the #admin Slack channel
 - Several people at hack for LA run the onboarding and help new members through the process
   - There is a calendar invite for the panelists for the second half of the onboarding
-    - webinar link for attendee registration
     - onboarding deck
     - link to self-help deck
     - second meeting invite
