@@ -42,5 +42,5 @@ All the panelists from 2022 have been invited to be panelists for 2023
   - new volunteer form - outside usa**
 - figjam**
 
-*Items that you need to be permissioned on directly
+*Items that you need to be permissioned on directly<br>
 **We don't make these public outside the onboarding
