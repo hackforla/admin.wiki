@@ -1,4 +1,7 @@
 ## Unsubscribing from unnecessary emails
+It's important to keep the email box only receiving necessary email in order to:
+- make it easy for new PMs on the project to get up to speed quickly.  
+- all emails that come to project accounts also are forwarded to an org wide email in case there are any urgent notifications.  It's important to reduce the amount of mail that goes to that account, in order to help the admin team be as effective as possible.
 
 ### Facebook
 - If it's a weekly update, keep it & create a filter so that it archives immediately and goes directly to that label.  In the future, you might want to review those if the team wants to use Facebook for future project promotion.
