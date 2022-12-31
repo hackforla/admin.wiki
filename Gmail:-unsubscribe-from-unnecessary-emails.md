@@ -1,5 +1,5 @@
 ## Unsubscribing from unnecessary emails
-It's important to keep the email box only receiving necessary email in order to:
+It's important to keep the project email boxes only receiving necessary email in order to:
 - make it easy for new PMs on the project to get up to speed quickly.  
 - all emails that come to project accounts also are forwarded to an org wide email in case there are any urgent notifications.  It's important to reduce the amount of mail that goes to that account, in order to help the admin team be as effective as possible.
 
