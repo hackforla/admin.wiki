@@ -13,7 +13,7 @@ It's important to keep the project email boxes only receiving necessary email in
 ### Twitter
 - If it's a recommendation of people you should follow, unsubscribe.  This will slow down the notifications but not stop them completely. 
 - Log into the twitter account for your project and then go to https://twitter.com/settings/email_notifications and choose the following settings
-<img src="https://user-images.githubusercontent.com/37763229/210153997-52c21ef9-a632-4c97-85e5-0439f229643b.png" width=300px>
+  <img src="https://user-images.githubusercontent.com/37763229/210153997-52c21ef9-a632-4c97-85e5-0439f229643b.png" width=300px>
 
 
 ### Calendar Invite responses
