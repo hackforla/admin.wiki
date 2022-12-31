@@ -52,3 +52,4 @@ All the panelists from 2022 have been invited to be panelists for 2023
 @channel join us tonight for new new volunteer onboarding [Replace with ZOOM LINK] - starts in 10 min.
 ```
 - Use the [Onboarding Assistance Steps slides](https://docs.google.com/presentation/d/1AqzNrYK1Z_uYhZM8udEoCBHYneBOf7jmOpPQLEl-Ha8/) - needs a redo (some of the steps are old)
+- update the slack link if it's out of date
