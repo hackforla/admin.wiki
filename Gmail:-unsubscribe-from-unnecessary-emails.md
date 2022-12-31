@@ -11,7 +11,10 @@ It's important to keep the project email boxes only receiving necessary email in
 - If it's a recommendation of people you should follow, unsubscribe.
 
 ### Twitter
-- If it's a recommendation of people you should follow, unsubscribe.
+- If it's a recommendation of people you should follow, unsubscribe.  This will slow down the notifications but not stop them completely. 
+- Log into the twitter account for your project and then go to https://twitter.com/settings/email_notifications and choose the following settings
+<img src="https://user-images.githubusercontent.com/37763229/210153997-52c21ef9-a632-4c97-85e5-0439f229643b.png" width=300px>
+
 
 ### Calendar Invite responses
 Don't delete the calendar invite responses, you might need them to remove people permanently from invites.  The easier thing to do is to set up filters.  We have written a tutorial on how to do that so that it's consistent across all teams
