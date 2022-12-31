@@ -29,7 +29,7 @@ Hack for LA Onboarding Events
 ### How to join as a panelist
 All the panelists from 2022 have been invited to be panelists for 2023
 - Go to your email and search for `Panelist for Hack for LA Onboarding`
-- Make sure you are opening the email with the links for the event for the current day
+- Make sure you are opening the email with the links for the event for the current day.  If you do not see the invite, reach out to us on the #admin slack channel
 
 ### Documents and links used during the onboarding
 - [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/)
