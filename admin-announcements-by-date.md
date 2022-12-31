@@ -1,6 +1,6 @@
 ## Admin Announcements by Date
 
-### 2022-12-30
+### 2022-12-31
 
 📣 All the project emails need to forward to hfla-email-all@hackforla.org
 
