@@ -1,5 +1,11 @@
 ## Admin Announcements by Date
 
+### 2022-12-30
+
+📣 All the project emails need to forward to hfla-email-all@hackforla.org
+
+   📄 Please follow the instructions to add project managers to the forwarding: [Forward emails to team members](https://github.com/hackforla/product-management/wiki/Forward-emails-to-team-members)
+
 ### 2022-12-29
 
 📣 We have set up a new  2FA verification system for our Gmail accounts, so Bonnie's or anyone else's number is no longer required to receive access. 
