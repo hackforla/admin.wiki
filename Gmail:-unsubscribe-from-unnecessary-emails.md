@@ -1,0 +1,15 @@
+## Unsubscribing from unnecessary emails
+
+### Facebook
+- If it's a weekly update, keep it & create a filter so that it archives immediately and goes directly to that label.  In the future, you might want to review those if the team wants to use Facebook for future project promotion.
+- If it's a recommendation of people you should follow, unsubscribe.
+
+### Instagram
+- If it's a recommendation of people you should follow, unsubscribe.
+
+### Twitter
+- If it's a recommendation of people you should follow, unsubscribe.
+
+### Calendar Invite responses
+Don't delete the calendar invite responses, you might need them to remove people permanently from invites.  The easier thing to do is to set up filters.  We have written a tutorial on how to do that so that it's consistent across all teams
+- [Setup email filters for Calendar invites](https://github.com/hackforla/admin/wiki/Gmail:-Setup-email-filters-for-Calendar-invites)
