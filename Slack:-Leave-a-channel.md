@@ -1,0 +1,1 @@
+# Slack: How to leave a channel
