@@ -28,6 +28,10 @@ We are in the process of writing [guides for 1Password](1Password-Guides).  They
 - Docs
 - Sheets
   - [Formatting](https://github.com/hackforla/admin/wiki/Sheets:-How-to-format-a-spreadsheet-professionally)
+  - Filters
+    - Column
+      - [How to create a column filter](https://github.com/hackforla/admin/wiki/Sheets:-How-to-create-a-column-filter)
+      - [How to remove a column filter](https://github.com/hackforla/admin/wiki/Sheets:-How-to-remove-a-column-filter)
 - Tables
 - [Presentations]
 
