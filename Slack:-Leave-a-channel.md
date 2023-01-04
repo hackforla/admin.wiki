@@ -1,4 +1,4 @@
-### How to leave a channel
+### How to leave a Slack channel
 
 #### Option 1
 - Click on the down arrow next to the channel name in the main window
