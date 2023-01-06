@@ -17,7 +17,7 @@ Could this question be answered by a peer or a community of practice lead? Pleas
 Is it an administrative or partnership issue? Please use the [#admin](https://hackforla.slack.com/archives/C01Q24YF56J) channel
 
 If you need a letter of recommendation (LOR) for school
-- Make a copy of this document
+- Make a copy of [LOR template](https://docs.google.com/document/d/1O99jhN6oFiKv9ZtjmTDEbzxvcDa9_MNe3yBTasslP2g/template/preview)
 - share it with bonnie@hackforla.org
 - use the Reach Bonnie form below to submit your finished document and request for LOR
 
