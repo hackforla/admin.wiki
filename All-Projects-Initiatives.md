@@ -1,0 +1,18 @@
+## All Projects Initiatives
+We conduct a variety of initiatives that are applicable to all projects
+
+### Initiatives
+#### 2FA
+Setting up 2Factor Authentication (also called 2-Step Verification) on all project emails
+
+#### Calendar Audit and Reconciliation
+- Repo: [admin-calendaring](https://github.com/hackforla/admin-calendaring)
+
+#### Google Drive Migration
+- Repo: [google-drive-migration](https://github.com/hackforla/google-drive-migration)
+
+#### Slack Audit and 
+- Repo: None yet
+
+### Resources
+- [All Projects Initiatives Google Drive](https://drive.google.com/drive/u/0/folders/10puxe0hJoQhJhicDAGULqaUqIv6BB2LL)
