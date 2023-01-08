@@ -6,7 +6,9 @@ We conduct a variety of initiatives that are applicable to all projects
 Setting up 2Factor Authentication (also called 2-Step Verification) on all project emails
 
 #### Calendar Audit and Reconciliation
+Checking all the places where meetings appear
 - Repo: [admin-calendaring](https://github.com/hackforla/admin-calendaring)
+- [Overview/README](https://github.com/hackforla/admin-calendaring/blob/main/README.md)
 
 #### Google Drive Migration
 - Repo: [google-drive-migration](https://github.com/hackforla/google-drive-migration)
