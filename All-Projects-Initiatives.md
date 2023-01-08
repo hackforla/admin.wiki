@@ -14,7 +14,7 @@ Checking all the places where meetings appear
 - Repo: [google-drive-migration](https://github.com/hackforla/google-drive-migration)
 - [Overview/README](https://github.com/hackforla/google-drive-migration/blob/main/README.md)
 
-#### Slack Audit and Recomendations
+#### Slack Audit and Recommendations
 - Repo: None yet
 
 ### Resources
