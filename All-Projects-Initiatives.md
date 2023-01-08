@@ -27,5 +27,7 @@ Checking all the places where meetings appear
   - ![everyone can view folder](https://user-images.githubusercontent.com/37763229/211176755-d929f2db-da0e-420e-bc51-57837b1c3fcb.png) Templates
   - ![image](https://user-images.githubusercontent.com/37763229/211176782-18467bd1-6bc9-4174-b3f5-5c0f9fdd4b78.png) TEST
 *The folders with the image of the people are set to anyone can view
+- Files
+  - `[Initiative Initials] Active Project List`
     
 
