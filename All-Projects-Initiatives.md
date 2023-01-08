@@ -22,9 +22,9 @@ Checking all the places where meetings appear
 
 #### How the All Projects Initiatives Google Drive is set up
 - Folders
-  - ![image](https://user-images.githubusercontent.com/37763229/211176755-d929f2db-da0e-420e-bc51-57837b1c3fcb.png) Instructional Resources (videos, etc.)*
+  - ![everyone can view folder](https://user-images.githubusercontent.com/37763229/211176755-d929f2db-da0e-420e-bc51-57837b1c3fcb.png) Instructional Resources (videos, etc.)
   - ![image](https://user-images.githubusercontent.com/37763229/211176771-5bf1afda-0d18-4589-848d-24ae62c1c97c.png) Logos, and other source materials
-  - ![image](https://user-images.githubusercontent.com/37763229/211176755-d929f2db-da0e-420e-bc51-57837b1c3fcb.png) Templates
+  - ![everyone can view folder](https://user-images.githubusercontent.com/37763229/211176755-d929f2db-da0e-420e-bc51-57837b1c3fcb.png) Templates
   - ![image](https://user-images.githubusercontent.com/37763229/211176782-18467bd1-6bc9-4174-b3f5-5c0f9fdd4b78.png) TEST
 
     
