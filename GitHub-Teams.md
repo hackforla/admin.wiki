@@ -1,14 +1,20 @@
 # GitHub Teams
+In order to be able to use GitHub effectively, team members must get the following access
+1. Added to the Hack for LA GitHub org 
+   - Onboarding steps: https://www.hackforla.org/getting-started
+   - Find next onboarding date: https://www.meetup.com/hackforla/events
+1. Added to your team, see the product wiki page [creating an onboard and offboard issue] if you team does not already have an issue with all the steps necessary
+1. (if they are a team lead) upgrade to maintainer access so that they can add other people to the team
 
+
+## Maintainers
 Every project at Hack for LA should have a Product Manager that has been given Maintainer status on both Read and Write teams for the project's repository.  If you are a PM and don't have this access, let us know.
 
 Maintainer access allows the user to add other people to the team, as long as they are already in GitHub (which only happens during onboarding).
 
-### Onboarding
-Onboarding steps: https://www.hackforla.org/getting-started
-Find next onboarding date: https://www.meetup.com/hackforla/events
-
 ### See who has maintainer access on the specific team (base, read, write, admin)
+- [Find your teams](https://github.com/orgs/hackforla/teams)
+
 In this image you can see which people have maintainer access by the 
 ![Maintainer](https://user-images.githubusercontent.com/37763229/212486359-faa40a9c-7231-426c-9413-54397b422aee.png) icon
 
