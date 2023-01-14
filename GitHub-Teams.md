@@ -1,6 +1,6 @@
 # GitHub Teams
 In order to be able to use GitHub effectively, team members must get the following access
-1. Added to the Hack for LA GitHub org 
+1. Added to the Hack for LA GitHub org (happens only during onboarding)
    - Onboarding steps: https://www.hackforla.org/getting-started
    - Find next onboarding date: https://www.meetup.com/hackforla/events
 1. Added to your team, see the product wiki page [creating an onboard and offboard issue](https://github.com/hackforla/product-management/wiki/Onboard-Offboard) if your team does not already have an issue with all the steps necessary
