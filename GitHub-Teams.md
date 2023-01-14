@@ -8,7 +8,7 @@ In order to be able to use GitHub effectively, team members must get the followi
 
 
 ## Maintainers
-Every project at Hack for LA should have a Product Manager that has been given Maintainer status on both Read and Write teams for the project's repository.  If you are a PM and don't have this access, let us know.
+Every project at Hack for LA should have a Product Manager that has been given Maintainer status on both Read and Write teams for the project's repository.  If you are a PM and don't have this access, let us know by writing to us in the #admin Slack channel with the name of your team and your role.
 
 Maintainer access allows the user to add other people to the team, as long as they are already in GitHub (which only happens during onboarding).
 
