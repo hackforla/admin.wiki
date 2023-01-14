@@ -10,15 +10,15 @@ In this image you can see which people have maintainer access by the
 See this example from Lucky Parking
 ![image](https://user-images.githubusercontent.com/37763229/212486286-252ab86e-27dd-4797-8db9-7ec73eeb9278.png)
 
-If you are a maintainer, you can make someone else a maintainer byL
+If you are a maintainer, you can make someone else a maintainer by
 
-choosing the checkbox next to their name
-![image](https://user-images.githubusercontent.com/37763229/212486471-2a20ac8b-226e-4372-88cc-07cf57412074.png)
-Use the drop down menu
+choosing the checkbox next to their name<br>
+![image](https://user-images.githubusercontent.com/37763229/212486471-2a20ac8b-226e-4372-88cc-07cf57412074.png)<br>
+Use the drop down menu<br>
 ![x member selected](https://user-images.githubusercontent.com/37763229/212486531-99552b3f-a8fa-4b93-9092-27d7e4015ecb.png)
 
-Choose Maintainer
-Choose Change Role
+Choose Maintainer<br>
+Choose Change Role<br>
 ![image](https://user-images.githubusercontent.com/37763229/212486588-ff920c97-70d1-4bf5-be61-cb3c83c3dc53.png)
 
 
