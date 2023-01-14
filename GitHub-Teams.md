@@ -31,5 +31,5 @@ Use the drop-down menu<br>
 
 Choose Maintainer<br>
 Choose Change Role<br>
-<img src="https://user-images.githubusercontent.com/37763229/212486588-ff920c97-70d1-4bf5-be61-cb3c83c3dc53.png width=200px alt="">
+<img src="https://user-images.githubusercontent.com/37763229/212486588-ff920c97-70d1-4bf5-be61-cb3c83c3dc53.png" width=200px alt="">
 
