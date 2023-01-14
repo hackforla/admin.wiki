@@ -15,7 +15,7 @@ Maintainer access allows the user to add other people to the team, as long as th
 ### See who has maintainer access on the specific team (base, read, write, admin)
 - [Find your teams](https://github.com/orgs/hackforla/teams)
 
-In this image you can see which people have maintainer access by the 
+In this image from the Lucky Parking X team you can see which people have maintainer access by the 
 ![Maintainer](https://user-images.githubusercontent.com/37763229/212486359-faa40a9c-7231-426c-9413-54397b422aee.png) icon
 
 See this example from Lucky Parking
