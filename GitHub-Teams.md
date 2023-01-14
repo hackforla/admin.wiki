@@ -4,12 +4,18 @@ Every project at Hack for LA should have a Product Manager that has been given M
 
 Maintainer access allows the user to add other people to the team, as long as they are already in GitHub (which only happens during onboarding).
 
+### Onboarding
+Onboarding steps: https://www.hackforla.org/getting-started
+Find next onboarding date: https://www.meetup.com/hackforla/events
+
+### See who has maintainer access on the specific team (base, read, write, admin)
 In this image you can see which people have maintainer access by the 
 ![Maintainer](https://user-images.githubusercontent.com/37763229/212486359-faa40a9c-7231-426c-9413-54397b422aee.png) icon
 
 See this example from Lucky Parking
 ![image](https://user-images.githubusercontent.com/37763229/212486286-252ab86e-27dd-4797-8db9-7ec73eeb9278.png)
 
+### Upgrade a team members access to maintainer within teams
 If you are a maintainer, you can make someone else a maintainer by
 
 choosing the checkbox next to their name<br>
@@ -21,8 +27,3 @@ Choose Maintainer<br>
 Choose Change Role<br>
 ![image](https://user-images.githubusercontent.com/37763229/212486588-ff920c97-70d1-4bf5-be61-cb3c83c3dc53.png)
 
-
-
-
-Onboarding steps: https://www.hackforla.org/getting-started
-Find next onboarding date: https://www.meetup.com/hackforla/events
