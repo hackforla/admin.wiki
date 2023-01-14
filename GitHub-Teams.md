@@ -3,7 +3,7 @@ In order to be able to use GitHub effectively, team members must get the followi
 1. Added to the Hack for LA GitHub org 
    - Onboarding steps: https://www.hackforla.org/getting-started
    - Find next onboarding date: https://www.meetup.com/hackforla/events
-1. Added to your team, see the product wiki page [creating an onboard and offboard issue](https://github.com/hackforla/product-management/wiki/Onboard-Offboard) if you team does not already have an issue with all the steps necessary
+1. Added to your team, see the product wiki page [creating an onboard and offboard issue](https://github.com/hackforla/product-management/wiki/Onboard-Offboard) if your team does not already have an issue with all the steps necessary
 1. (if they are a team lead) upgrade to maintainer access so that they can add other people to the team
 
 
@@ -21,12 +21,12 @@ In this image you can see which people have maintainer access by the
 See this example from Lucky Parking
 ![image](https://user-images.githubusercontent.com/37763229/212486286-252ab86e-27dd-4797-8db9-7ec73eeb9278.png)
 
-### Upgrade a team members access to maintainer within teams
+### Upgrade a team member's access to maintainer within teams
 If you are a maintainer, you can make someone else a maintainer by
 
 choosing the checkbox next to their name<br>
 ![image](https://user-images.githubusercontent.com/37763229/212486471-2a20ac8b-226e-4372-88cc-07cf57412074.png)<br>
-Use the drop down menu<br>
+Use the drop-down menu<br>
 ![x member selected](https://user-images.githubusercontent.com/37763229/212486531-99552b3f-a8fa-4b93-9092-27d7e4015ecb.png)
 
 Choose Maintainer<br>
