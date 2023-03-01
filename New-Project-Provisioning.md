@@ -1,5 +1,10 @@
 ## New Project Provisions
 - GitHub Repo
+  - gather details
+    - name
+    - description
+    - template to use
+  - Remove unnecessary issue templates
   - Project Board
   - Wiki
 - Google Shared Drive
