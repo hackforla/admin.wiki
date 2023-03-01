@@ -1,13 +1,16 @@
 ## New Project Provisions
-### Gmail account
-#### 2FA Setup
-### Google Shared Drive
-### 1password vault
-### GitHub Repo
-#### Project Board
-#### Wiki
-### Slack Channel
-### Figma Account
-### Social Media Accounts
-### One Sheet
-### Project Page on hackforla.org
+- GitHub Repo
+  - Project Board
+  - Wiki
+- Google Shared Drive
+- One Sheet
+  - first draft
+- 1password vault
+- Gmail account
+  - 2FA Setup
+- Slack Channel
+- Figma Account
+- Branding
+  - Brand Book
+- Project Page on hackforla.org
+- Social Media Accounts
