@@ -18,7 +18,7 @@ Hack for LA Onboarding Events
 - The onboarding event is held approximately every two weeks
 
 ### What does the onboarding entail
-- The event is split up into two parts, the first being a webinar.  The webinar service is provided by Code for America.
+- The event is split up into two parts, the first being a webinar.  The webinar service is provided by Civic Tech Structure.
 
 ### How to start the onboarding
 - log into 1Password
