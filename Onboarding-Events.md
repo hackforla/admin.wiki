@@ -26,10 +26,14 @@ Hack for LA Onboarding Events
 - Log into the Gmail account into a separate profile
 - Log into the Zoom from the Gmail
 
-### How to join as a panelist
+### How to join as a panelist (if you want to attend the first half of onboarding, optional)
 All the panelists from 2022 have been invited to be panelists for 2023
 - Go to your email and search for `Panelist for Hack for LA Onboarding`
 - Make sure you are opening the email with the links for the event for the current day.  If you do not see the invite, reach out to us on the #admin slack channel
+
+### How to join as a co-host (2nd half of onboarding, mandatory for a CoP representative)
+- Sign into the meeting
+- Use the 'Reactions' menu at the bottom of the screen to 'raise your hand'. This will let the host know that you need to be made a co-host.
 
 ### Documents and links used during the onboarding
 - [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/)
