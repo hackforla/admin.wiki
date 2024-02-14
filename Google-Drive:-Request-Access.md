@@ -15,7 +15,7 @@ After Hack for LA onboarding, you can join a project that has an open role by co
 2. There are files still stored in the project's legacy folders. Only a few people have access to these folders (to stop people putting new items in them while we transition out of them.)  If you have already onboarded to your team and have access to the current drive, and you think the file you want might be in the project's old drive, ask the PM if they can access it and if they cannot, see below for additional steps.
 
 ### Getting Access to a Guide
-If you are trying to get access to a guide.  All guides should be set to anyone can view.  If the one you want is not, reach out to the guides team by messaging them on the #guides Slack channel with the following info:
+If you are trying to get access to a guide.  All guides should be set to anyone can view.  If the one you want is not, reach out to the guides team by messaging them on the [#guides](https://hackforla.slack.com/archives/C028T9XU9S5) Slack channel with the following info:
 - Your Name (if different from your slack handle)-
  URL of the doc, sheet or presentation
 - The type of access you want (view or edit)
